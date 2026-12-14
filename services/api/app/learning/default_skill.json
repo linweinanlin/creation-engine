@@ -1,0 +1,13 @@
+{
+  "skill_name": "product-image-agent",
+  "version": "1.0.0",
+  "prompt_overlays": [
+    "优先保持商品结构、包装文字和品牌颜色",
+    "生成完成后提醒用户人工核对商品还原度"
+  ],
+  "default_aspect_ratio": "1:1",
+  "route_defaults": {
+    "white_background": "create_white_background",
+    "follow_up_edit": "edit_previous_image"
+  }
+}

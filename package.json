@@ -1,0 +1,13 @@
+{
+  "name": "creation-engine-platform",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "pnpm --filter @creation-engine/web dev",
+    "build": "pnpm --filter @creation-engine/web build",
+    "test": "pnpm --filter @creation-engine/web test",
+    "lint": "pnpm --filter @creation-engine/web lint",
+    "typecheck": "pnpm --filter @creation-engine/web typecheck"
+  }
+}
+

@@ -1,0 +1,21 @@
+services:
+  api:
+    build: ./services/api
+    ports:
+      - "8000:8000"
+    environment:
+      ARK_API_KEY: ${ARK_API_KEY:-}
+      DESIGNKIT_OPENCLAW_AK: ${DESIGNKIT_OPENCLAW_AK:-}
+      DASHSCOPE_API_KEY: ${DASHSCOPE_API_KEY:-}
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      API_BASE_URL: http://api:8000
+    depends_on:
+      - api
+
